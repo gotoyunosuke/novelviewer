@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+	<html lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>小説閲覧サイト | 作品名検索</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Stick&family=Zen+Kaku+Gothic+Antique&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="../assets/common/sanitize.css">
+		<link rel="stylesheet" href="../assets/common/style.css">
+		<link rel="stylesheet" href="../assets/css/jump.css">
+	</head>
+	<body>
+		<header>
+			<div class="logo">
+				小説閲覧サイト
+			</div>
+			<div id="drawer-btn">≡</div>
+		</header>
+		<div class="all-content">
+			<nav>
+				<div>
+					各種リンク
+				</div>
+				<ul>
+					<li><a href="../index.html">トップページ</a></li>
+					<li><a href="../pages/jump.html">作品名で検索</a></li>
+					<li><a href="../pages/disclaimer.html">免責事項</a></li>
+				</ul>
+			</nav>
+			<div class="main-content" id="content1">
+				<input type="text" id="searchByName" placeholder="作品名を入力">
+				<div id="searchBtn">検索</div>
+			</div>
+			<div class="main-content content2" id="content2">
+				<a href="view.html" class="work-link" id="workLink"></a>
+				<div class="nothing" id="nothing">作品がありません</div>
+			</div>
+			<div class="inpage-link">
+				<div>
+					ページ内リンク
+				</div>
+				<a href="#content1">トップ</a>
+			</div>
+		</div>
+		<script src="../assets/scripts/jump.js"></script>
+	</body>
+</html>

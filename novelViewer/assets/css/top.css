@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+.main-content {
+    height: 300px;
+}
+.main-content .content1 div {
+    display: flex;
+    position: absolute;
+    width: 384px;
+    left: calc(35vw - 192px);
+}
+.main-content .content1 .link1 {
+    display: block;
+    position: absolute;
+    width: 150px;
+    left: calc(35vw - 75px);
+    top: 100px;
+}
+.main-content .content1 .link2 {
+    display: block;
+    position: absolute;
+    width: 150px;
+    left: calc(35vw - 50px);
+    top: 200px;
+}

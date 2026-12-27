@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+.main-content {
+    height: 100px;
+}
+#searchByName {
+    display: flex;
+    position: absolute;
+    left: calc(35vw - 125px);
+    width: 200px;
+    height: 40px;
+    top: 30px;
+}
+#searchBtn {
+    display: flex;
+    position: absolute;
+    width: 50px;
+    left: calc(35vw + 75px);
+    top: 30px;
+}
+.content2 {
+    top: 120px;
+    height: 150px;
+}
+.work-link {
+    display: flex;
+    position: absolute;
+    left: calc(35vw - 100px);
+}
+.nothing {
+    display: flex;
+    position: absolute;
+    left: calc(35vw - 100px);
+    width: 200px;
+}
+.invisible {
+    display: none;
+}
