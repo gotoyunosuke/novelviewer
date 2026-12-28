@@ -23,3 +23,16 @@
     left: calc(35vw - 50px);
     top: 200px;
 }
+@media screen and (max-width: 1366px) {
+    .main-content .content1 div {
+        left: calc(44vw - 130px);
+        width: 260px;
+        font-size: 16px;
+    }
+    .main-content .content1 .link1 {
+        left: calc(44vw - 75px);
+    }
+    .main-content .content1 .link2 {
+        left: calc(44vw - 50px);
+    }
+}

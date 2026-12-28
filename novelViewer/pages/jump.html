@@ -16,10 +16,10 @@
 			<div class="logo">
 				小説閲覧サイト
 			</div>
-			<div id="drawer-btn">≡</div>
+			<div id="drawerBtn">≡</div>
 		</header>
 		<div class="all-content">
-			<nav>
+			<nav id="nav" class="drawer-close">
 				<div>
 					各種リンク
 				</div>
@@ -32,18 +32,20 @@
 			<div class="main-content" id="content1">
 				<input type="text" id="searchByName" placeholder="作品名を入力">
 				<div id="searchBtn">検索</div>
+				<div class="main-content content2" id="content2">
+					<a href="view.html" class="work-link" id="workLink"></a>
+					<div class="nothing" id="nothing">作品がありません</div>
+				</div>
 			</div>
-			<div class="main-content content2" id="content2">
-				<a href="view.html" class="work-link" id="workLink"></a>
-				<div class="nothing" id="nothing">作品がありません</div>
-			</div>
-			<div class="inpage-link">
+			
+			<div class="inpage-link drawer-close" id="inpageLink">
 				<div>
 					ページ内リンク
 				</div>
 				<a href="#content1">トップ</a>
 			</div>
 		</div>
+		<script src="../assets/common/script.js"></script>
 		<script src="../assets/scripts/jump.js"></script>
 	</body>
 </html>

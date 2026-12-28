@@ -21,6 +21,7 @@
 .content2 {
     top: 120px;
     height: 150px;
+    left: 0px;
 }
 .work-link {
     display: flex;
@@ -35,4 +36,18 @@
 }
 .invisible {
     display: none;
+}
+@media screen and (max-width: 1366px) {
+    .work-link {
+        left: calc(44vw - 100px);
+    }
+    .nothing {
+        left: calc(44vw - 100px);
+    }
+    #searchByName {
+        left: calc(44vw - 125px);
+    }
+    #searchBtn {
+        left: calc(44vw + 75px);
+    }
 }

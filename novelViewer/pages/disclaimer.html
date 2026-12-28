@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<title>小説閲覧サイト | 50音検索</title>
+		<title>小説閲覧サイト | 免責事項</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&family=Stick&family=Zen+Kaku+Gothic+Antique&display=swap" rel="stylesheet">
@@ -17,10 +17,10 @@
 			<div class="logo">
 				小説閲覧サイト
 			</div>
-			<div id="drawer-btn">≡</div>
+			<div id="drawerBtn">≡</div>
 		</header>
 		<div class="all-content">
-			<nav>
+			<nav id="nav" class="drawer-close">
 				<div>
 					各種リンク
 				</div>
@@ -44,12 +44,13 @@
 				当サイトに掲載されている作品には青空文庫をはじめとする外部のサイトや著作物から複製、公開しているものが含まれています。<br>
 				原著の著作権が消滅していても、編集、解説などを行った人物が保有する著作権は消滅していない場合があります。詳しくは<a href="https://www.aozora.gr.jp/guide/kijyunn.html" target="_blank">青空文庫収録ファイルの取り扱い基準</a>をご確認ください。<br>
 			</div>
-			<div class="inpage-link">
+			<div class="inpage-link drawer-close" id="inpageLink">
 				<div>
 					ページ内リンク
 				</div>
 				<a href="#content1">トップ</a>
 			</div>
 		</div>
+		<script src="../assets/common/script.js"></script>
 	</body>
 </html>
