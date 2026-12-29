@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+.all-content .main-content a {
+    display: block;
+    text-align: center;
+    width: 70vw;
+    margin-bottom: 20px;
+}
+@media screen and (max-width: 1366px) {
+    .all-content .main-content a {
+        width: calc(88vw - 20px);
+    }
+}
+@media screen and (max-width: 600px) {
+    .all-content .main-content a {
+        font-size: 20px;
+    }
+}

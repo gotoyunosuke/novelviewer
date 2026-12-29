@@ -1,7 +1,7 @@
 @charset "UTF-8";
 
 .main-content {
-    height: 300px;
+    height: 400px;
 }
 .main-content .content1 div {
     display: flex;
@@ -19,9 +19,16 @@
 .main-content .content1 .link2 {
     display: block;
     position: absolute;
-    width: 150px;
-    left: calc(35vw - 50px);
+    width: 200px;
+    left: calc(35vw - 100px);
     top: 200px;
+}
+.main-content .content1 .link3 {
+    display: block;
+    position: absolute;
+    width: 100px;
+    left: calc(35vw - 50px);
+    top: 300px;
 }
 @media screen and (max-width: 1366px) {
     .main-content .content1 div {
@@ -33,6 +40,9 @@
         left: calc(44vw - 75px);
     }
     .main-content .content1 .link2 {
+        left: calc(44vw - 100px);
+    }
+    .main-content .content1 .link3 {
         left: calc(44vw - 50px);
     }
 }

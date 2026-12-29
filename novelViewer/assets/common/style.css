@@ -24,7 +24,7 @@ header {
     display: flex;
     position: fixed;
     top: 0;
-    height: 5vh;
+    height: 50px;
     background-color: rgba(73, 73, 96, 0.7);
     width: 100vw;
     z-index: 1000;
@@ -79,6 +79,10 @@ header .logo {
     width: 11vw;
     list-style: none;
 }
+.inpage-link a {
+    display: block;
+    width: 100%;
+}
 @media screen and (max-width: 1366px) {
     #drawerBtn {
         display: flex;
@@ -90,7 +94,7 @@ header .logo {
         width: 300px;
     }
     .inpage-link {
-        top: 400px;
+        top: 430px;
         z-index: 900;
         transition: ease 100ms;
         width: 300px;
@@ -108,5 +112,17 @@ header .logo {
     }
     .all-content nav.drawer-close {
         display: none;
+    }
+    @media screen and (max-height: 560px) {
+        .all-content nav {
+            left: calc(50vw - 250px);
+            width: 200px;
+            top: 70px;
+        }
+        .inpage-link {
+            left: calc(50vw + 100px);
+            width: 200px;
+            top: 70px;
+        }
     }
 }

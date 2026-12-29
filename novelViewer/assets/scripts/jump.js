@@ -28,6 +28,22 @@
         linkPlace.href = 'view.html?work=otominoteisou';
         linkPlace.textContent = 'お富の貞操を読む';
         workExist = true;
+        } else if(name === '白痴') {
+            linkPlace.href = 'view.html?work=hakuti';
+            linkPlace.textContent = '白痴を読む';
+            workExist = true;
+        } else if(name === '恩讐の彼方に') {
+            linkPlace.href = 'view.html?work=onsyuunokanatani';
+            linkPlace.textContent = '恩讐の彼方にを読む';
+            workExist = true;
+        } else if(name === '途上') {
+            linkPlace.href = 'view.html?work=tojou';
+            linkPlace.textContent = '途上を読む';
+            workExist = true;
+        } else if(name === '六の宮の姫君') {
+            linkPlace.href = 'view.html?work=rokunomiyanohimegimi';
+            linkPlace.textContent = '六の宮の姫君を読む';
+            workExist = true;
         } else {
             workExist = false;
         }

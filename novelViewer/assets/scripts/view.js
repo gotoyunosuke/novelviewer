@@ -21,6 +21,22 @@
         loadScript.src = '../novels/otominoteisou.js';
         title = 'お富の貞操';
         document.body.appendChild(loadScript);
+    } else if(work === 'tojou') {
+        loadScript.src = '../novels/tojou.js';
+        title = '途上';
+        document.body.appendChild(loadScript);
+    } else if(work === 'hakuti') {
+        loadScript.src = '../novels/hakuti.js';
+        title = '白痴';
+        document.body.appendChild(loadScript);
+    } else if(work === 'onsyuunokanatani') {
+        loadScript.src = '../novels/onsyuunokanatani.js';
+        title = '恩讐の彼方に';
+        document.body.appendChild(loadScript);
+    } else if(work === 'rokunomiyanohimegimi') {
+        loadScript.src = '../novels/rokunomiyanohimegimi.js';
+        title = '六の宮の姫君';
+        document.body.appendChild(loadScript);
     }
     document.title = `小説閲覧サイト | ${title}`;
 }
